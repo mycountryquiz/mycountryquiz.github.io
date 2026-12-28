@@ -67,7 +67,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 2349580,
+          "value": 2349622,
           "year": 2025
         },
         "area": {
@@ -75,15 +75,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 30540188271,
+          "value": 30511562039,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 12998,
+          "value": 12986,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 28170,
+          "value": 28140,
           "year": 2025
         },
         "density": {
@@ -239,15 +239,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 4500982732,
+          "value": 4571685777,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 54292,
+          "value": 55144,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 80950,
+          "value": 78960,
           "year": 2025
         },
         "density": {
@@ -295,11 +295,11 @@
           "year": 2024
         },
         "gdp": {
-          "value": 122174889424,
+          "value": 121273965487,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 3129,
+          "value": 3106,
           "year": 2025
         },
         "gni_per_capita_ppp": {
@@ -355,15 +355,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 2338196296,
+          "value": 2249425926,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 24819,
+          "value": 23877,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 34670,
+          "value": 33710,
           "year": 2025
         },
         "density": {
@@ -411,15 +411,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 683097891619,
+          "value": 685206867644,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 14898,
+          "value": 14944,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 31920,
+          "value": 31910,
           "year": 2025
         },
         "density": {
@@ -428,7 +428,7 @@
         },
         "literacy": {
           "value": 99.1,
-          "year": 2020
+          "year": 2025
         },
         "hdi": {
           "value": 0.861,
@@ -463,7 +463,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 3086700,
+          "value": 3086600,
           "year": 2025
         },
         "area": {
@@ -471,15 +471,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 29243452882,
+          "value": 29308526136,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 9474,
+          "value": 9495,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 24020,
+          "value": 23880,
           "year": 2025
         },
         "density": {
@@ -487,8 +487,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 99.8,
-          "year": 2023
+          "value": 99.9,
+          "year": 2024
         },
         "hdi": {
           "value": 0.811,
@@ -507,7 +507,7 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 81.3,
+          "value": 83.4,
           "year": 2024
         },
         "forest_area": {
@@ -523,7 +523,7 @@
       "region": "Latin America & Caribbean",
       "metrics": {
         "population": {
-          "value": 108785,
+          "value": 109545,
           "year": 2025
         },
         "area": {
@@ -531,19 +531,19 @@
           "year": 2024
         },
         "gdp": {
-          "value": 4167588070,
-          "year": 2024
+          "value": 4358268325,
+          "year": 2025
         },
         "gdp_per_capita": {
-          "value": 38591,
-          "year": 2024
+          "value": 39785,
+          "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 48900,
-          "year": 2024
+          "value": 52430,
+          "year": 2025
         },
         "density": {
-          "value": 600,
+          "value": 600.1,
           "year": 2024
         },
         "literacy": {
@@ -579,7 +579,7 @@
       "region": "East Asia & Pacific",
       "metrics": {
         "population": {
-          "value": 27614411,
+          "value": 27611026,
           "year": 2025
         },
         "area": {
@@ -587,15 +587,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1798518933689,
+          "value": 1804898443664,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 65130,
+          "value": 65369,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 69930,
+          "value": 70190,
           "year": 2025
         },
         "density": {
@@ -635,7 +635,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 9208163,
+          "value": 9206585,
           "year": 2025
         },
         "area": {
@@ -643,15 +643,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 579470021095,
+          "value": 585552838971,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 62930,
+          "value": 63602,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 77010,
+          "value": 77370,
           "year": 2025
         },
         "density": {
@@ -691,7 +691,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 10246996,
+          "value": 10243620,
           "year": 2025
         },
         "area": {
@@ -703,11 +703,11 @@
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 7411,
+          "value": 7413,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 25430,
+          "value": 25490,
           "year": 2025
         },
         "density": {
@@ -759,16 +759,16 @@
           "year": 2024
         },
         "gdp": {
-          "value": 15832800000,
-          "year": 2024
+          "value": 17218700000,
+          "year": 2025
         },
         "gdp_per_capita": {
-          "value": 39455,
-          "year": 2024
+          "value": 42723,
+          "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 39610,
-          "year": 2024
+          "value": 44610,
+          "year": 2025
         },
         "density": {
           "value": 40.1,
@@ -807,7 +807,7 @@
       "region": "Middle East, North Africa, Afghanistan & Pakistan",
       "metrics": {
         "population": {
-          "value": 1600366,
+          "value": 1603260,
           "year": 2025
         },
         "area": {
@@ -819,11 +819,11 @@
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 30597,
+          "value": 30541,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 65500,
+          "value": 65380,
           "year": 2025
         },
         "density": {
@@ -943,7 +943,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 24840,
+          "value": 24950,
           "year": 2025
         },
         "density": {
@@ -983,7 +983,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 9085991,
+          "value": 9082690,
           "year": 2025
         },
         "area": {
@@ -995,11 +995,11 @@
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 10279,
+          "value": 10283,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 34310,
+          "value": 34430,
           "year": 2025
         },
         "density": {
@@ -1027,8 +1027,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 94.3,
-          "year": 2024
+          "value": 95.5,
+          "year": 2025
         },
         "forest_area": {
           "value": 44.1,
@@ -1043,7 +1043,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 11941781,
+          "value": 11919402,
           "year": 2025
         },
         "area": {
@@ -1055,15 +1055,15 @@
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 60750,
+          "value": 60864,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 75620,
+          "value": 75850,
           "year": 2025
         },
         "density": {
-          "value": 388.9,
+          "value": 388.6,
           "year": 2024
         },
         "hdi": {
@@ -1083,8 +1083,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 95.8,
-          "year": 2024
+          "value": 96.5,
+          "year": 2025
         },
         "forest_area": {
           "value": 22,
@@ -1107,15 +1107,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 3326500000,
+          "value": 3334451638,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 7865,
+          "value": 7884,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 14230,
+          "value": 14120,
           "year": 2025
         },
         "density": {
@@ -1167,15 +1167,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 24566420904,
+          "value": 29088701136,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 1658,
+          "value": 1964,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 4760,
+          "value": 5630,
           "year": 2025
         },
         "density": {
@@ -1227,16 +1227,16 @@
           "year": 2024
         },
         "gdp": {
-          "value": 9194499000,
-          "year": 2024
+          "value": 9420000000,
+          "year": 2025
         },
         "gdp_per_capita": {
-          "value": 142250,
-          "year": 2024
+          "value": 145922,
+          "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 122530,
-          "year": 2024
+          "value": 127360,
+          "year": 2025
         },
         "density": {
           "value": 1197,
@@ -1279,15 +1279,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 3579320145,
+          "value": 3654054510,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 4493,
+          "value": 4587,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 18520,
+          "value": 18810,
           "year": 2025
         },
         "density": {
@@ -1355,8 +1355,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 96.7,
-          "year": 2024
+          "value": 95.6,
+          "year": 2025
         },
         "hdi": {
           "value": 0.742,
@@ -1399,15 +1399,15 @@
           "year": 2023
         },
         "gdp": {
-          "value": 32599982936,
+          "value": 33509972470,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 10382,
+          "value": 10672,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 25810,
+          "value": 26320,
           "year": 2025
         },
         "density": {
@@ -1435,8 +1435,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 86.1,
-          "year": 2024
+          "value": 90.1,
+          "year": 2025
         },
         "forest_area": {
           "value": 42.2,
@@ -1459,15 +1459,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 19928479839,
+          "value": 19926211679,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 7778,
+          "value": 7777,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 19960,
+          "value": 20300,
           "year": 2025
         },
         "density": {
@@ -1523,7 +1523,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 22670,
+          "value": 22710,
           "year": 2025
         },
         "density": {
@@ -1531,8 +1531,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 94.7,
-          "year": 2024
+          "value": 95.1,
+          "year": 2025
         },
         "hdi": {
           "value": 0.798,
@@ -1551,8 +1551,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 84.5,
-          "year": 2024
+          "value": 84.9,
+          "year": 2025
         },
         "forest_area": {
           "value": 58.5,
@@ -1615,15 +1615,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 15031980994,
+          "value": 14997074782,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 32235,
+          "value": 32160,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 95420,
+          "value": 95730,
           "year": 2025
         },
         "density": {
@@ -1631,8 +1631,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 96.1,
-          "year": 2011
+          "value": 96.4,
+          "year": 2021
         },
         "hdi": {
           "value": 0.892,
@@ -1667,7 +1667,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 6433302,
+          "value": 6430284,
           "year": 2025
         },
         "area": {
@@ -1675,15 +1675,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 130777235530,
+          "value": 131374927524,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 20328,
+          "value": 20431,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 42170,
+          "value": 41860,
           "year": 2025
         },
         "density": {
@@ -1711,8 +1711,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 82.4,
-          "year": 2024
+          "value": 79.7,
+          "year": 2025
         },
         "forest_area": {
           "value": 36.4,
@@ -1795,11 +1795,11 @@
           "year": 2024
         },
         "gdp": {
-          "value": 3364713864,
+          "value": 3652227649,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 234,
+          "value": 254,
           "year": 2025
         },
         "gni_per_capita_ppp": {
@@ -1871,8 +1871,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 71.9,
-          "year": 2021
+          "value": 87.7,
+          "year": 2019
         },
         "hdi": {
           "value": 0.629,
@@ -1915,15 +1915,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 58933453924,
+          "value": 59240956794,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 1972,
+          "value": 1983,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 5700,
+          "value": 5690,
           "year": 2025
         },
         "density": {
@@ -1975,15 +1975,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 2319899772426,
+          "value": 2321181506742,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 55698,
+          "value": 55728,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 66820,
+          "value": 65930,
           "year": 2025
         },
         "density": {
@@ -2091,12 +2091,12 @@
           "year": 2024
         },
         "gdp": {
-          "value": 7765336505,
-          "year": 2024
+          "value": 8116592466,
+          "year": 2025
         },
         "gdp_per_capita": {
-          "value": 104293,
-          "year": 2024
+          "value": 107017,
+          "year": 2025
         },
         "gni_per_capita_ppp": {
           "value": 74470,
@@ -2107,8 +2107,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 98.9,
-          "year": 2017
+          "value": 99.2,
+          "year": 2025
         },
         "life_expectancy": {
           "value": 80.5,
@@ -2147,15 +2147,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 3066109226,
+          "value": 4816325531,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 556,
+          "value": 874,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 1390,
+          "value": 2120,
           "year": 2025
         },
         "density": {
@@ -2207,7 +2207,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 21472835225,
+          "value": 21465515793,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -2215,7 +2215,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 2770,
+          "value": 2800,
           "year": 2025
         },
         "density": {
@@ -2283,8 +2283,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 96.4,
-          "year": 2017
+          "value": 98,
+          "year": 2024
         },
         "hdi": {
           "value": 0.897,
@@ -2335,7 +2335,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 29160,
+          "value": 29170,
           "year": 2025
         },
         "density": {
@@ -2363,7 +2363,7 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 91.6,
+          "value": 91.8,
           "year": 2025
         },
         "forest_area": {
@@ -2387,15 +2387,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 457410034203,
+          "value": 457095462916,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 8562,
+          "value": 8556,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 22250,
+          "value": 22230,
           "year": 2025
         },
         "density": {
@@ -2403,8 +2403,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 95.3,
-          "year": 2024
+          "value": 95.5,
+          "year": 2025
         },
         "hdi": {
           "value": 0.798,
@@ -2447,15 +2447,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1814920856,
+          "value": 1795766564,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 2056,
+          "value": 2034,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 4260,
+          "value": 4210,
           "year": 2025
         },
         "density": {
@@ -2463,8 +2463,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 75.6,
-          "year": 2021
+          "value": 76.9,
+          "year": 2024
         },
         "hdi": {
           "value": 0.621,
@@ -2523,8 +2523,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 97.4,
-          "year": 2011
+          "value": 98,
+          "year": 2025
         },
         "hdi": {
           "value": 0.838,
@@ -2543,8 +2543,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 87.2,
-          "year": 2024
+          "value": 90,
+          "year": 2025
         },
         "forest_area": {
           "value": 59.1,
@@ -2619,7 +2619,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 3876200,
+          "value": 3874993,
           "year": 2025
         },
         "area": {
@@ -2627,20 +2627,24 @@
           "year": 2024
         },
         "gdp": {
-          "value": 105060182186,
+          "value": 106247911304,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 27104,
+          "value": 27419,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 50410,
+          "value": 49660,
           "year": 2025
         },
         "density": {
           "value": 69.1,
           "year": 2024
+        },
+        "literacy": {
+          "value": 99.1,
+          "year": 2011
         },
         "hdi": {
           "value": 0.893,
@@ -2659,8 +2663,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 83.6,
-          "year": 2024
+          "value": 85.9,
+          "year": 2025
         },
         "forest_area": {
           "value": 34.8,
@@ -2731,7 +2735,7 @@
       "region": "Latin America & Caribbean",
       "metrics": {
         "population": {
-          "value": 156263,
+          "value": 157060,
           "year": 2025
         },
         "area": {
@@ -2739,15 +2743,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 3561178212,
-          "year": 2024
+          "value": 3820443873,
+          "year": 2025
         },
         "gdp_per_capita": {
-          "value": 22833,
-          "year": 2024
+          "value": 24325,
+          "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 33330,
+          "value": 33350,
           "year": 2024
         },
         "density": {
@@ -2791,15 +2795,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 41225787247,
+          "value": 43294241720,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 41783,
+          "value": 43880,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 57390,
+          "value": 58120,
           "year": 2025
         },
         "density": {
@@ -2843,7 +2847,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 10886878,
+          "value": 10912670,
           "year": 2025
         },
         "area": {
@@ -2855,16 +2859,20 @@
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 35917,
+          "value": 35832,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 57870,
+          "value": 58920,
           "year": 2025
         },
         "density": {
           "value": 141.3,
           "year": 2024
+        },
+        "literacy": {
+          "value": 99.8,
+          "year": 2016
         },
         "hdi": {
           "value": 0.91,
@@ -2883,8 +2891,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 87.7,
-          "year": 2024
+          "value": 88.5,
+          "year": 2025
         },
         "forest_area": {
           "value": 38.4,
@@ -2907,15 +2915,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 462526660468,
+          "value": 470948359667,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 76970,
+          "value": 78372,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 85460,
+          "value": 86870,
           "year": 2025
         },
         "density": {
@@ -2963,15 +2971,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 4624533092,
+          "value": 4489378395,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 3906,
+          "value": 3791,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 8660,
+          "value": 8520,
           "year": 2025
         },
         "density": {
@@ -3019,15 +3027,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 723859259,
+          "value": 738200000,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 10989,
+          "value": 11207,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 22130,
+          "value": 22290,
           "year": 2025
         },
         "density": {
@@ -3091,8 +3099,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 94,
-          "year": 2024
+          "value": 94.3,
+          "year": 2025
         },
         "hdi": {
           "value": 0.789,
@@ -3135,11 +3143,11 @@
           "year": 2024
         },
         "gdp": {
-          "value": 91030531317,
+          "value": 92833570213,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 807,
+          "value": 823,
           "year": 2025
         },
         "gni_per_capita_ppp": {
@@ -3211,8 +3219,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 93.5,
-          "year": 2024
+          "value": 93.7,
+          "year": 2025
         },
         "hdi": {
           "value": 0.784,
@@ -3231,8 +3239,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 77.2,
-          "year": 2024
+          "value": 80.1,
+          "year": 2025
         },
         "forest_area": {
           "value": 49.7,
@@ -3255,7 +3263,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 365254630180,
+          "value": 365254631391,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -3271,8 +3279,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 79.5,
-          "year": 2022
+          "value": 80.4,
+          "year": 2024
         },
         "hdi": {
           "value": 0.741,
@@ -3331,8 +3339,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 89.8,
-          "year": 2024
+          "value": 90.3,
+          "year": 2025
         },
         "hdi": {
           "value": 0.681,
@@ -3351,8 +3359,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 66.5,
-          "year": 2024
+          "value": 82.2,
+          "year": 2025
         },
         "forest_area": {
           "value": 33,
@@ -3389,6 +3397,10 @@
         "density": {
           "value": 67.5,
           "year": 2024
+        },
+        "literacy": {
+          "value": 88.9,
+          "year": 2023
         },
         "hdi": {
           "value": 0.668,
@@ -3483,7 +3495,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 1366475,
+          "value": 1365370,
           "year": 2025
         },
         "area": {
@@ -3491,15 +3503,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 47030833799,
+          "value": 47317799796,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 34418,
+          "value": 34656,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 51370,
+          "value": 51970,
           "year": 2025
         },
         "density": {
@@ -3551,15 +3563,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 5160679613,
+          "value": 5400996516,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 4108,
+          "value": 4300,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 11390,
+          "value": 11630,
           "year": 2025
         },
         "density": {
@@ -3611,7 +3623,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 126358758448,
+          "value": 126358758692,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -3627,8 +3639,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 60.5,
-          "year": 2022
+          "value": 58.2,
+          "year": 2024
         },
         "hdi": {
           "value": 0.533,
@@ -3663,7 +3675,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 54900,
+          "value": 54862,
           "year": 2025
         },
         "area": {
@@ -3671,16 +3683,16 @@
           "year": 2024
         },
         "gdp": {
-          "value": 4052937170,
-          "year": 2024
+          "value": 4452035448,
+          "year": 2025
         },
         "gdp_per_capita": {
-          "value": 74175,
-          "year": 2024
+          "value": 81150,
+          "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 83480,
-          "year": 2024
+          "value": 88280,
+          "year": 2025
         },
         "density": {
           "value": 39.9,
@@ -3723,15 +3735,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 6198013062,
+          "value": 6175050853,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 6642,
+          "value": 6617,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 15360,
+          "value": 15280,
           "year": 2025
         },
         "density": {
@@ -3771,7 +3783,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 5646436,
+          "value": 5644426,
           "year": 2025
         },
         "area": {
@@ -3779,15 +3791,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 317039368820,
+          "value": 318410038365,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 56149,
+          "value": 56411,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 66300,
+          "value": 66570,
           "year": 2025
         },
         "density": {
@@ -3811,8 +3823,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 93.7,
-          "year": 2024
+          "value": 94.1,
+          "year": 2025
         },
         "forest_area": {
           "value": 74.2,
@@ -3827,7 +3839,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 68720337,
+          "value": 68997455,
           "year": 2025
         },
         "area": {
@@ -3835,19 +3847,19 @@
           "year": 2024
         },
         "gdp": {
-          "value": 3366315927447,
+          "value": 3379842729587,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 48986,
+          "value": 48985,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 65110,
+          "value": 65080,
           "year": 2025
         },
         "density": {
-          "value": 127.2,
+          "value": 127.6,
           "year": 2024
         },
         "hdi": {
@@ -3867,8 +3879,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 88.7,
-          "year": 2024
+          "value": 89.6,
+          "year": 2025
         },
         "forest_area": {
           "value": 32.9,
@@ -3891,12 +3903,12 @@
           "year": 2024
         },
         "gdp": {
-          "value": 6323716355,
-          "year": 2024
+          "value": 6888999319,
+          "year": 2025
         },
         "gdp_per_capita": {
-          "value": 22440,
-          "year": 2024
+          "value": 24389,
+          "year": 2025
         },
         "density": {
           "value": 80,
@@ -3939,15 +3951,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 21427119323,
+          "value": 23752244220,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 8263,
+          "value": 9160,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 21660,
+          "value": 21880,
           "year": 2025
         },
         "density": {
@@ -3999,15 +4011,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 2593673988,
+          "value": 2801736135,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 919,
+          "value": 993,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 3660,
+          "value": 3710,
           "year": 2025
         },
         "density": {
@@ -4015,8 +4027,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 51.6,
-          "year": 2021
+          "value": 58.4,
+          "year": 2025
         },
         "hdi": {
           "value": 0.543,
@@ -4035,7 +4047,7 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 49.5,
+          "value": 57.1,
           "year": 2024
         },
         "forest_area": {
@@ -4059,19 +4071,19 @@
           "year": 2024
         },
         "gdp": {
-          "value": 38143612855,
+          "value": 39536648804,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 9692,
+          "value": 10045,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 27570,
+          "value": 27740,
           "year": 2025
         },
         "density": {
-          "value": 66.7,
+          "value": 68.5,
           "year": 2024
         },
         "literacy": {
@@ -4111,7 +4123,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 83491249,
+          "value": 83522129,
           "year": 2025
         },
         "area": {
@@ -4119,15 +4131,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 5050922925047,
+          "value": 5118495916655,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 60496,
+          "value": 61283,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 78140,
+          "value": 78110,
           "year": 2025
         },
         "density": {
@@ -4151,8 +4163,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 93.5,
-          "year": 2024
+          "value": 94.6,
+          "year": 2025
         },
         "forest_area": {
           "value": 32.8,
@@ -4175,7 +4187,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 114209905279,
+          "value": 114209908310,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -4267,7 +4279,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 10413962,
+          "value": 10369461,
           "year": 2025
         },
         "area": {
@@ -4279,15 +4291,15 @@
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 26948,
+          "value": 27064,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 44310,
+          "value": 44740,
           "year": 2025
         },
         "density": {
-          "value": 80.7,
+          "value": 80.5,
           "year": 2024
         },
         "literacy": {
@@ -4311,8 +4323,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 86.3,
-          "year": 2024
+          "value": 89.2,
+          "year": 2025
         },
         "forest_area": {
           "value": 36.9,
@@ -4387,15 +4399,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1420173229,
+          "value": 1460345626,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 12107,
+          "value": 12449,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 20170,
+          "value": 20620,
           "year": 2025
         },
         "density": {
@@ -4499,7 +4511,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 15020,
+          "value": 15000,
           "year": 2025
         },
         "density": {
@@ -4507,8 +4519,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 82.1,
-          "year": 2024
+          "value": 84.2,
+          "year": 2025
         },
         "hdi": {
           "value": 0.666,
@@ -4551,15 +4563,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 28346024753,
+          "value": 42451085900,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 1877,
+          "value": 2811,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 4730,
+          "value": 7570,
           "year": 2025
         },
         "density": {
@@ -4611,15 +4623,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 2527930273,
+          "value": 2525431818,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 1124,
+          "value": 1123,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 3320,
+          "value": 3310,
           "year": 2025
         },
         "density": {
@@ -4671,15 +4683,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 27097477218,
+          "value": 26764944844,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 32414,
+          "value": 32016,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 80300,
+          "value": 80060,
           "year": 2025
         },
         "density": {
@@ -4731,7 +4743,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 32077278409,
+          "value": 32077278491,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -4739,7 +4751,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 3130,
+          "value": 3140,
           "year": 2025
         },
         "density": {
@@ -4851,20 +4863,24 @@
           "year": 2024
         },
         "gdp": {
-          "value": 427310315922,
+          "value": 427062659202,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 56983,
+          "value": 56950,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 88500,
+          "value": 88610,
           "year": 2025
         },
         "density": {
           "value": 7165.8,
           "year": 2024
+        },
+        "literacy": {
+          "value": 95.1,
+          "year": 2021
         },
         "hdi": {
           "value": 0.97,
@@ -4895,7 +4911,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 9514251,
+          "value": 9513965,
           "year": 2025
         },
         "area": {
@@ -4907,16 +4923,20 @@
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 25907,
+          "value": 25908,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 48630,
+          "value": 49030,
           "year": 2025
         },
         "density": {
           "value": 104.8,
           "year": 2024
+        },
+        "literacy": {
+          "value": 99.6,
+          "year": 2022
         },
         "hdi": {
           "value": 0.878,
@@ -4935,8 +4955,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 93.8,
-          "year": 2024
+          "value": 92.8,
+          "year": 2025
         },
         "forest_area": {
           "value": 22.8,
@@ -4951,7 +4971,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 392404,
+          "value": 391884,
           "year": 2025
         },
         "area": {
@@ -4959,15 +4979,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 38582528789,
+          "value": 38470520938,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 98323,
+          "value": 98168,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 83250,
+          "value": 82980,
           "year": 2025
         },
         "density": {
@@ -5015,15 +5035,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 3956067115772,
+          "value": 3908963178796,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 2702,
+          "value": 2670,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 11600,
+          "value": 11680,
           "year": 2025
         },
         "density": {
@@ -5032,7 +5052,7 @@
         },
         "literacy": {
           "value": 78.2,
-          "year": 2024
+          "year": 2025
         },
         "hdi": {
           "value": 0.7,
@@ -5075,7 +5095,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1445642584164,
+          "value": 1445642584145,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -5111,8 +5131,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 72.8,
-          "year": 2024
+          "value": 77.6,
+          "year": 2025
         },
         "forest_area": {
           "value": 50.7,
@@ -5135,15 +5155,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 362682115433,
+          "value": 443227989277,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 3924,
+          "value": 4796,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 19660,
+          "value": 20040,
           "year": 2025
         },
         "density": {
@@ -5151,8 +5171,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 88.9,
-          "year": 2023
+          "value": 89.2,
+          "year": 2024
         },
         "hdi": {
           "value": 0.804,
@@ -5195,15 +5215,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 254367293538,
+          "value": 229225210892,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 5410,
+          "value": 4875,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 14290,
+          "value": 12850,
           "year": 2025
         },
         "density": {
@@ -5211,8 +5231,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 84.1,
-          "year": 2021
+          "value": 85.6,
+          "year": 2025
         },
         "hdi": {
           "value": 0.696,
@@ -5247,7 +5267,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 5484367,
+          "value": 5475422,
           "year": 2025
         },
         "area": {
@@ -5255,15 +5275,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 721701359046,
+          "value": 680748080792,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 131592,
+          "value": 124328,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 106310,
+          "value": 104590,
           "year": 2025
         },
         "density": {
@@ -5355,15 +5375,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 610777842874,
+          "value": 616594871569,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 60337,
+          "value": 60911,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 58870,
+          "value": 59510,
           "year": 2025
         },
         "density": {
@@ -5403,7 +5423,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 58915656,
+          "value": 58943146,
           "year": 2025
         },
         "area": {
@@ -5411,15 +5431,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 2551556954100,
+          "value": 2559414630840,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 43309,
+          "value": 43422,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 62870,
+          "value": 62850,
           "year": 2025
         },
         "density": {
@@ -5447,8 +5467,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 89.2,
-          "year": 2024
+          "value": 90.3,
+          "year": 2025
         },
         "forest_area": {
           "value": 31.8,
@@ -5479,7 +5499,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 13090,
+          "value": 13180,
           "year": 2025
         },
         "density": {
@@ -5535,7 +5555,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 58920,
+          "value": 59050,
           "year": 2025
         },
         "density": {
@@ -5599,8 +5619,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 94.4,
-          "year": 2024
+          "value": 94.1,
+          "year": 2025
         },
         "hdi": {
           "value": 0.76,
@@ -5643,15 +5663,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 306239209650,
+          "value": 306329810665,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 14692,
+          "value": 14696,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 41090,
+          "value": 41100,
           "year": 2025
         },
         "density": {
@@ -5659,8 +5679,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 99.7,
-          "year": 2009
+          "value": 99.9,
+          "year": 2021
         },
         "hdi": {
           "value": 0.863,
@@ -5759,15 +5779,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 349227254,
+          "value": 382771503,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 2559,
+          "value": 2804,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 6080,
+          "value": 5890,
           "year": 2025
         },
         "density": {
@@ -5887,7 +5907,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 9120,
+          "value": 9180,
           "year": 2025
         },
         "density": {
@@ -5939,7 +5959,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 18302970219,
+          "value": 18302970218,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -5947,7 +5967,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 9800,
+          "value": 9830,
           "year": 2025
         },
         "density": {
@@ -5991,7 +6011,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 1847785,
+          "value": 1852831,
           "year": 2025
         },
         "area": {
@@ -5999,15 +6019,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 48618869160,
+          "value": 49328176525,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 26312,
+          "value": 26623,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 45740,
+          "value": 46240,
           "year": 2025
         },
         "density": {
@@ -6035,8 +6055,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 92.7,
-          "year": 2024
+          "value": 94.4,
+          "year": 2025
         },
         "forest_area": {
           "value": 55.6,
@@ -6059,16 +6079,16 @@
           "year": 2024
         },
         "gdp": {
-          "value": 25971643441,
-          "year": 2024
+          "value": 36878382492,
+          "year": 2025
         },
         "gdp_per_capita": {
-          "value": 4473,
-          "year": 2024
+          "value": 6305,
+          "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 11790,
-          "year": 2024
+          "value": 11880,
+          "year": 2025
         },
         "density": {
           "value": 567.5,
@@ -6119,15 +6139,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 2573572920,
+          "value": 2518975653,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 1089,
+          "value": 1066,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 3900,
+          "value": 3990,
           "year": 2025
         },
         "density": {
@@ -6179,11 +6199,11 @@
           "year": 2024
         },
         "gdp": {
-          "value": 5245938900,
+          "value": 5216000000,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 915,
+          "value": 910,
           "year": 2025
         },
         "gni_per_capita_ppp": {
@@ -6239,20 +6259,24 @@
           "year": 2024
         },
         "gdp": {
-          "value": 48098909614,
+          "value": 44553798502,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 6449,
+          "value": 5974,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 17150,
+          "value": 17950,
           "year": 2025
         },
         "density": {
           "value": 4.2,
           "year": 2024
+        },
+        "literacy": {
+          "value": 86.7,
+          "year": 2006
         },
         "hdi": {
           "value": 0.722,
@@ -6287,7 +6311,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 41024,
+          "value": 41057,
           "year": 2025
         },
         "area": {
@@ -6299,7 +6323,7 @@
           "year": 2024
         },
         "gdp_per_capita": {
-          "value": 220167,
+          "value": 220162,
           "year": 2024
         },
         "density": {
@@ -6339,7 +6363,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 2888774,
+          "value": 2889128,
           "year": 2025
         },
         "area": {
@@ -6347,15 +6371,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 95210150818,
+          "value": 96175331565,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 32959,
+          "value": 33289,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 55010,
+          "value": 55530,
           "year": 2025
         },
         "density": {
@@ -6399,7 +6423,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 686970,
+          "value": 686466,
           "year": 2025
         },
         "area": {
@@ -6411,11 +6435,11 @@
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 147252,
+          "value": 147360,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 106640,
+          "value": 106020,
           "year": 2025
         },
         "density": {
@@ -6463,24 +6487,24 @@
           "year": 2024
         },
         "gdp": {
-          "value": 52061007670,
+          "value": 51640823382,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 75902,
+          "value": 75289,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 125630,
-          "year": 2024
+          "value": 137030,
+          "year": 2025
         },
         "density": {
           "value": 20630.6,
           "year": 2024
         },
         "literacy": {
-          "value": 96.5,
-          "year": 2016
+          "value": 97.4,
+          "year": 2021
         },
         "life_expectancy": {
           "value": 83.3,
@@ -6515,11 +6539,11 @@
           "year": 2024
         },
         "gdp": {
-          "value": 19620352036,
+          "value": 19478810486,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 599,
+          "value": 595,
           "year": 2025
         },
         "gni_per_capita_ppp": {
@@ -6575,11 +6599,11 @@
           "year": 2024
         },
         "gdp": {
-          "value": 14918276698,
+          "value": 14139877625,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 672,
+          "value": 636,
           "year": 2025
         },
         "gni_per_capita_ppp": {
@@ -6591,8 +6615,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 70.2,
-          "year": 2020
+          "value": 74.9,
+          "year": 2024
         },
         "hdi": {
           "value": 0.516,
@@ -6635,15 +6659,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 472193128645,
+          "value": 472730756807,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 13125,
+          "value": 13139,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 40070,
+          "value": 40150,
           "year": 2025
         },
         "density": {
@@ -6671,8 +6695,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 98,
-          "year": 2024
+          "value": 98.3,
+          "year": 2025
         },
         "forest_area": {
           "value": 57.7,
@@ -6695,15 +6719,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 7741066861,
+          "value": 7742275185,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 14615,
+          "value": 14617,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 25600,
+          "value": 25780,
           "year": 2025
         },
         "density": {
@@ -6755,11 +6779,11 @@
           "year": 2024
         },
         "gdp": {
-          "value": 30069148581,
+          "value": 30134169939,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 1193,
+          "value": 1196,
           "year": 2025
         },
         "gni_per_capita_ppp": {
@@ -6807,7 +6831,7 @@
       "region": "Middle East, North Africa, Afghanistan & Pakistan",
       "metrics": {
         "population": {
-          "value": 579704,
+          "value": 581252,
           "year": 2025
         },
         "area": {
@@ -6815,15 +6839,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 27771821561,
+          "value": 27898853474,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 47907,
+          "value": 47998,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 64900,
+          "value": 63750,
           "year": 2025
         },
         "density": {
@@ -6875,15 +6899,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 308000000,
+          "value": 303160600,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 8489,
+          "value": 8356,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 10590,
+          "value": 10890,
           "year": 2025
         },
         "density": {
@@ -6891,7 +6915,7 @@
           "year": 2024
         },
         "literacy": {
-          "value": 95.8,
+          "value": 95.7,
           "year": 2021
         },
         "hdi": {
@@ -6935,15 +6959,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 11679910946,
+          "value": 12358009683,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 2198,
+          "value": 2325,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 7640,
+          "value": 7550,
           "year": 2025
         },
         "density": {
@@ -6995,15 +7019,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 16157804492,
+          "value": 17616574588,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 12991,
+          "value": 14164,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 37000,
+          "value": 39210,
           "year": 2025
         },
         "density": {
@@ -7011,8 +7035,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 94.3,
-          "year": 2023
+          "value": 93.1,
+          "year": 2022
         },
         "hdi": {
           "value": 0.822,
@@ -7055,15 +7079,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1832641364776,
+          "value": 1835039399230,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 13889,
+          "value": 13907,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 25070,
+          "value": 25050,
           "year": 2025
         },
         "density": {
@@ -7071,8 +7095,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 95.6,
-          "year": 2024
+          "value": 96,
+          "year": 2025
         },
         "hdi": {
           "value": 0.802,
@@ -7115,15 +7139,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 501797600,
+          "value": 514520300,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 4414,
+          "value": 4526,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 5080,
+          "value": 5150,
           "year": 2025
         },
         "density": {
@@ -7163,7 +7187,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 2360527,
+          "value": 2377108,
           "year": 2025
         },
         "area": {
@@ -7175,11 +7199,11 @@
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 8622,
+          "value": 8562,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 19990,
+          "value": 19870,
           "year": 2025
         },
         "density": {
@@ -7231,12 +7255,12 @@
           "year": 2024
         },
         "gdp": {
-          "value": 11125788838,
-          "year": 2024
+          "value": 11974544304,
+          "year": 2025
         },
         "gdp_per_capita": {
-          "value": 288002,
-          "year": 2024
+          "value": 312317,
+          "year": 2025
         },
         "density": {
           "value": 18536.9,
@@ -7271,7 +7295,7 @@
       "region": "East Asia & Pacific",
       "metrics": {
         "population": {
-          "value": 3568978,
+          "value": 3572835,
           "year": 2025
         },
         "area": {
@@ -7283,11 +7307,11 @@
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 7108,
+          "value": 7101,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 18460,
+          "value": 18730,
           "year": 2025
         },
         "density": {
@@ -7331,7 +7355,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 623129,
+          "value": 623115,
           "year": 2025
         },
         "area": {
@@ -7339,15 +7363,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 9232801465,
+          "value": 9343898474,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 14817,
+          "value": 14995,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 35700,
+          "value": 36120,
           "year": 2025
         },
         "density": {
@@ -7375,8 +7399,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 88.9,
-          "year": 2024
+          "value": 94.1,
+          "year": 2025
         },
         "forest_area": {
           "value": 61.5,
@@ -7399,15 +7423,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 182374250612,
+          "value": 183972813707,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 4672,
+          "value": 4713,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 10960,
+          "value": 11050,
           "year": 2025
         },
         "density": {
@@ -7459,15 +7483,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 22337997046,
+          "value": 23538139596,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 627,
+          "value": 661,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 1540,
+          "value": 1560,
           "year": 2025
         },
         "density": {
@@ -7519,11 +7543,11 @@
           "year": 2024
         },
         "gdp": {
-          "value": 81665773810,
+          "value": 84501873571,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 1489,
+          "value": 1541,
           "year": 2025
         },
         "gni_per_capita_ppp": {
@@ -7715,8 +7739,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 68.7,
-          "year": 2019
+          "value": 71.6,
+          "year": 2021
         },
         "hdi": {
           "value": 0.633,
@@ -7751,7 +7775,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 18087633,
+          "value": 18087118,
           "year": 2025
         },
         "area": {
@@ -7759,15 +7783,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1332767651100,
+          "value": 1322734530825,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 73684,
+          "value": 73131,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 85480,
+          "value": 85270,
           "year": 2025
         },
         "density": {
@@ -7815,12 +7839,12 @@
           "year": 2024
         },
         "gdp": {
-          "value": 8548919387,
-          "year": 2024
+          "value": 8643129545,
+          "year": 2025
         },
         "gdp_per_capita": {
-          "value": 29213,
-          "year": 2024
+          "value": 29266,
+          "year": 2025
         },
         "density": {
           "value": 15.8,
@@ -7871,7 +7895,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 53600,
+          "value": 55780,
           "year": 2025
         },
         "density": {
@@ -7919,7 +7943,7 @@
           "year": 2023
         },
         "gdp": {
-          "value": 22237167113,
+          "value": 22237175864,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -7979,15 +8003,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 21646191388,
+          "value": 21229612235,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 775,
+          "value": 760,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 2150,
+          "value": 2140,
           "year": 2025
         },
         "density": {
@@ -8015,8 +8039,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 15.6,
-          "year": 2024
+          "value": 39.5,
+          "year": 2025
         },
         "forest_area": {
           "value": 0.8,
@@ -8131,7 +8155,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 1820909,
+          "value": 1820509,
           "year": 2025
         },
         "area": {
@@ -8139,15 +8163,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 19101199817,
+          "value": 20222114610,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 10490,
+          "value": 11108,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 26680,
+          "value": 28500,
           "year": 2025
         },
         "density": {
@@ -8247,7 +8271,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 107770,
+          "value": 107670,
           "year": 2025
         },
         "density": {
@@ -8295,24 +8319,24 @@
           "year": 2024
         },
         "gdp": {
-          "value": 109604780696,
+          "value": 109726984321,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 19947,
+          "value": 19970,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 39390,
-          "year": 2024
+          "value": 40440,
+          "year": 2025
         },
         "density": {
           "value": 17.1,
           "year": 2024
         },
         "literacy": {
-          "value": 97.3,
-          "year": 2022
+          "value": 97.4,
+          "year": 2024
         },
         "hdi": {
           "value": 0.858,
@@ -8355,15 +8379,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 407307214476,
+          "value": 408629049469,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 1596,
+          "value": 1601,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 6430,
+          "value": 6440,
           "year": 2025
         },
         "density": {
@@ -8371,8 +8395,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 58.9,
-          "year": 2021
+          "value": 60.9,
+          "year": 2025
         },
         "hdi": {
           "value": 0.56,
@@ -8415,15 +8439,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 345000000,
+          "value": 351677063,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 19532,
+          "value": 19910,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 23480,
+          "value": 23580,
           "year": 2025
         },
         "density": {
@@ -8431,8 +8455,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 99.8,
-          "year": 2020
+          "value": 96.6,
+          "year": 2015
         },
         "hdi": {
           "value": 0.818,
@@ -8492,7 +8516,7 @@
         },
         "literacy": {
           "value": 97.9,
-          "year": 2024
+          "year": 2025
         },
         "hdi": {
           "value": 0.688,
@@ -8535,15 +8559,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 90462600000,
+          "value": 90698788153,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 19790,
+          "value": 19841,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 41770,
+          "value": 41660,
           "year": 2025
         },
         "density": {
@@ -8551,8 +8575,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 96.2,
-          "year": 2024
+          "value": 96.5,
+          "year": 2025
         },
         "hdi": {
           "value": 0.842,
@@ -8595,15 +8619,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 32498658654,
+          "value": 33105616141,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 3020,
+          "value": 3076,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 4840,
+          "value": 5020,
           "year": 2025
         },
         "density": {
@@ -8611,8 +8635,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 87,
-          "year": 2022
+          "value": 70.1,
+          "year": 2017
         },
         "hdi": {
           "value": 0.59,
@@ -8671,8 +8695,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 94.9,
-          "year": 2024
+          "value": 95.5,
+          "year": 2025
         },
         "hdi": {
           "value": 0.767,
@@ -8691,8 +8715,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 81.6,
-          "year": 2024
+          "value": 85.4,
+          "year": 2025
         },
         "forest_area": {
           "value": 36.5,
@@ -8723,7 +8747,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 17540,
+          "value": 17530,
           "year": 2025
         },
         "density": {
@@ -8775,7 +8799,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 487086123720,
+          "value": 487086127339,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -8827,7 +8851,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 36435861,
+          "value": 36415130,
           "year": 2025
         },
         "area": {
@@ -8835,15 +8859,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1035491784197,
+          "value": 1041178199053,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 28420,
+          "value": 28592,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 52290,
+          "value": 52590,
           "year": 2025
         },
         "density": {
@@ -8867,8 +8891,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 88.6,
-          "year": 2024
+          "value": 89.7,
+          "year": 2025
         },
         "forest_area": {
           "value": 31,
@@ -8883,7 +8907,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 10804871,
+          "value": 11405627,
           "year": 2025
         },
         "area": {
@@ -8891,24 +8915,24 @@
           "year": 2024
         },
         "gdp": {
-          "value": 346639825142,
+          "value": 348643001618,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 32082,
+          "value": 30568,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 52240,
+          "value": 49480,
           "year": 2025
         },
         "density": {
-          "value": 116.7,
+          "value": 123.3,
           "year": 2024
         },
         "literacy": {
-          "value": 94.5,
-          "year": 2011
+          "value": 96.8,
+          "year": 2021
         },
         "hdi": {
           "value": 0.892,
@@ -8927,8 +8951,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 88.5,
-          "year": 2024
+          "value": 89.5,
+          "year": 2025
         },
         "forest_area": {
           "value": 36.6,
@@ -8999,7 +9023,7 @@
       "region": "Middle East, North Africa, Afghanistan & Pakistan",
       "metrics": {
         "population": {
-          "value": 2972215,
+          "value": 2873401,
           "year": 2025
         },
         "area": {
@@ -9007,24 +9031,24 @@
           "year": 2024
         },
         "gdp": {
-          "value": 215559615385,
+          "value": 215559590920,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 72525,
+          "value": 75019,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 126290,
+          "value": 130700,
           "year": 2025
         },
         "density": {
-          "value": 248.7,
+          "value": 273.6,
           "year": 2024
         },
         "literacy": {
-          "value": 97.8,
-          "year": 2014
+          "value": 99.3,
+          "year": 2024
         },
         "hdi": {
           "value": 0.898,
@@ -9115,7 +9139,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 19020271,
+          "value": 19042237,
           "year": 2025
         },
         "area": {
@@ -9123,15 +9147,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 428677977855,
+          "value": 431700170005,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 22538,
+          "value": 22671,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 49550,
+          "value": 49850,
           "year": 2025
         },
         "density": {
@@ -9159,8 +9183,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 91.3,
-          "year": 2024
+          "value": 93.2,
+          "year": 2025
         },
         "forest_area": {
           "value": 30.2,
@@ -9219,8 +9243,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 94.4,
-          "year": 2024
+          "value": 95.6,
+          "year": 2025
         },
         "forest_area": {
           "value": 50.8,
@@ -9243,7 +9267,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 16372132990,
+          "value": 16372132985,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -9259,8 +9283,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 78.8,
-          "year": 2022
+          "value": 82.5,
+          "year": 2025
         },
         "hdi": {
           "value": 0.593,
@@ -9423,11 +9447,11 @@
           "year": 2024
         },
         "gdp": {
-          "value": 981293587,
+          "value": 971563701,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 4084,
+          "value": 4044,
           "year": 2025
         },
         "gni_per_capita_ppp": {
@@ -9483,15 +9507,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1276942933333,
+          "value": 1273554666667,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 34537,
+          "value": 34445,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 74400,
+          "value": 74470,
           "year": 2025
         },
         "density": {
@@ -9543,15 +9567,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 37006536238,
+          "value": 42486288398,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 1955,
+          "value": 2244,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 5100,
+          "value": 5770,
           "year": 2025
         },
         "density": {
@@ -9579,7 +9603,7 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 60.1,
+          "value": 62.3,
           "year": 2024
         },
         "forest_area": {
@@ -9595,7 +9619,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 6549143,
+          "value": 6549901,
           "year": 2025
         },
         "area": {
@@ -9603,15 +9627,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 99953324473,
+          "value": 101547466035,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 15262,
+          "value": 15504,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 31780,
+          "value": 32350,
           "year": 2025
         },
         "density": {
@@ -9639,8 +9663,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 87.7,
-          "year": 2024
+          "value": 90,
+          "year": 2025
         },
         "forest_area": {
           "value": 39.2,
@@ -9739,8 +9763,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 43.6,
-          "year": 2019
+          "value": 42.9,
+          "year": 2025
         },
         "hdi": {
           "value": 0.503,
@@ -9819,8 +9843,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 94.4,
-          "year": 2024
+          "value": 97.4,
+          "year": 2025
         },
         "forest_area": {
           "value": 21.8,
@@ -9843,16 +9867,16 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1887728480,
+          "value": 1894919827,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 42978,
+          "value": 43142,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 52060,
-          "year": 2024
+          "value": 54560,
+          "year": 2025
         },
         "density": {
           "value": 1275,
@@ -9883,7 +9907,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 5413813,
+          "value": 5414429,
           "year": 2025
         },
         "area": {
@@ -9895,11 +9919,11 @@
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 28544,
+          "value": 28540,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 47920,
+          "value": 48400,
           "year": 2025
         },
         "density": {
@@ -9939,7 +9963,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 2130986,
+          "value": 2132979,
           "year": 2025
         },
         "area": {
@@ -9947,15 +9971,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 79648204979,
+          "value": 80421666007,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 37376,
+          "value": 37704,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 58880,
+          "value": 58980,
           "year": 2025
         },
         "density": {
@@ -9979,8 +10003,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 90.8,
-          "year": 2024
+          "value": 91.6,
+          "year": 2025
         },
         "forest_area": {
           "value": 61.8,
@@ -10059,15 +10083,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 12995200000,
+          "value": 13234000000,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 661,
+          "value": 673,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 1640,
+          "value": 1690,
           "year": 2025
         },
         "density": {
@@ -10119,15 +10143,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 427184325997,
+          "value": 449658292724,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 6598,
+          "value": 6945,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 15600,
+          "value": 16240,
           "year": 2025
         },
         "density": {
@@ -10179,15 +10203,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1872374961553,
+          "value": 1881747723984,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 36227,
+          "value": 36408,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 64210,
+          "value": 64400,
           "year": 2025
         },
         "density": {
@@ -10215,8 +10239,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 97.9,
-          "year": 2024
+          "value": 96.1,
+          "year": 2025
         },
         "forest_area": {
           "value": 64.4,
@@ -10291,7 +10315,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 49355143,
+          "value": 49359198,
           "year": 2025
         },
         "area": {
@@ -10299,15 +10323,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1906453309986,
+          "value": 1909685061758,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 38627,
+          "value": 38690,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 59830,
+          "value": 60100,
           "year": 2025
         },
         "density": {
@@ -10335,8 +10359,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 95.8,
-          "year": 2024
+          "value": 96.3,
+          "year": 2025
         },
         "forest_area": {
           "value": 38.2,
@@ -10359,7 +10383,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 108825231671,
+          "value": 108825231841,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -10395,7 +10419,7 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 54.6,
+          "value": 49.9,
           "year": 2024
         },
         "forest_area": {
@@ -10419,15 +10443,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1183514815,
+          "value": 1173518519,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 25223,
+          "value": 25010,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 36430,
+          "value": 36230,
           "year": 2025
         },
         "density": {
@@ -10475,7 +10499,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 2656444444,
+          "value": 2656448148,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -10489,6 +10513,10 @@
         "density": {
           "value": 294.7,
           "year": 2024
+        },
+        "literacy": {
+          "value": 92.4,
+          "year": 2016
         },
         "hdi": {
           "value": 0.753,
@@ -10575,15 +10603,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1255222222,
+          "value": 1195514815,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 12562,
+          "value": 11964,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 22340,
+          "value": 22160,
           "year": 2025
         },
         "density": {
@@ -10691,15 +10719,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 4523657797,
+          "value": 4745177947,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 7070,
+          "value": 7416,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 21000,
+          "value": 21390,
           "year": 2025
         },
         "density": {
@@ -10751,15 +10779,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 668998664082,
+          "value": 676540484618,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 63133,
+          "value": 63845,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 76090,
+          "value": 77030,
           "year": 2025
         },
         "density": {
@@ -10799,7 +10827,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 9092436,
+          "value": 9087659,
           "year": 2025
         },
         "area": {
@@ -10811,15 +10839,15 @@
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 114769,
+          "value": 114829,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 101690,
+          "value": 98820,
           "year": 2025
         },
         "density": {
-          "value": 227.9,
+          "value": 228,
           "year": 2024
         },
         "hdi": {
@@ -10855,7 +10883,7 @@
       "region": "Middle East, North Africa, Afghanistan & Pakistan",
       "metrics": {
         "population": {
-          "value": 25620427,
+          "value": 25731836,
           "year": 2025
         },
         "area": {
@@ -10871,11 +10899,11 @@
           "year": 2022
         },
         "gni_per_capita_ppp": {
-          "value": 4740,
+          "value": 4910,
           "year": 2022
         },
         "density": {
-          "value": 134.4,
+          "value": 134.2,
           "year": 2024
         },
         "literacy": {
@@ -10939,8 +10967,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 99.7,
-          "year": 2009
+          "value": 99.8,
+          "year": 2020
         },
         "hdi": {
           "value": 0.735,
@@ -10983,7 +11011,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 90143496090,
+          "value": 95897488050,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -10999,7 +11027,7 @@
           "year": 2024
         },
         "literacy": {
-          "value": 78.2,
+          "value": 83,
           "year": 2022
         },
         "hdi": {
@@ -11043,15 +11071,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 577009981112,
+          "value": 576949980155,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 8057,
+          "value": 8056,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 25570,
+          "value": 25530,
           "year": 2025
         },
         "density": {
@@ -11059,8 +11087,8 @@
           "year": 2024
         },
         "literacy": {
-          "value": 91.1,
-          "year": 2022
+          "value": 98.2,
+          "year": 2025
         },
         "hdi": {
           "value": 0.796,
@@ -11079,8 +11107,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 90.9,
-          "year": 2024
+          "value": 92.3,
+          "year": 2025
         },
         "forest_area": {
           "value": 38.7,
@@ -11103,15 +11131,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1902180258,
+          "value": 2000599600,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 1341,
+          "value": 1410,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 5120,
+          "value": 5480,
           "year": 2025
         },
         "density": {
@@ -11119,7 +11147,7 @@
           "year": 2024
         },
         "literacy": {
-          "value": 69.4,
+          "value": 70.2,
           "year": 2022
         },
         "hdi": {
@@ -11179,7 +11207,7 @@
           "year": 2024
         },
         "literacy": {
-          "value": 72.6,
+          "value": 71,
           "year": 2022
         },
         "hdi": {
@@ -11223,15 +11251,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 679218219,
+          "value": 683971012,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 6547,
+          "value": 6593,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 9240,
+          "value": 9660,
           "year": 2025
         },
         "density": {
@@ -11283,15 +11311,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 25942749718,
+          "value": 25925646607,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 18967,
+          "value": 18955,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 36080,
+          "value": 36290,
           "year": 2025
         },
         "density": {
@@ -11339,15 +11367,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 57502836548,
+          "value": 57278949476,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 4657,
+          "value": 4639,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 14870,
+          "value": 14840,
           "year": 2025
         },
         "density": {
@@ -11375,8 +11403,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 76.5,
-          "year": 2024
+          "value": 77.7,
+          "year": 2025
         },
         "forest_area": {
           "value": 4.4,
@@ -11399,15 +11427,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1597293229287,
+          "value": 1602859554620,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 18599,
+          "value": 18664,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 44630,
+          "value": 44780,
           "year": 2025
         },
         "density": {
@@ -11519,16 +11547,16 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1745378000,
-          "year": 2024
+          "value": 1839400000,
+          "year": 2025
         },
         "gdp_per_capita": {
-          "value": 37507,
-          "year": 2024
+          "value": 39257,
+          "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 37500,
-          "year": 2024
+          "value": 39870,
+          "year": 2025
         },
         "density": {
           "value": 49.1,
@@ -11567,15 +11595,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 57345435,
+          "value": 70232049,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 6041,
+          "value": 7399,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 11000,
+          "value": 9650,
           "year": 2025
         },
         "density": {
@@ -11583,7 +11611,7 @@
           "year": 2024
         },
         "literacy": {
-          "value": 100,
+          "value": 99.4,
           "year": 2022
         },
         "hdi": {
@@ -11675,7 +11703,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 61985829288,
+          "value": 61985829290,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -11691,7 +11719,7 @@
           "year": 2024
         },
         "literacy": {
-          "value": 77,
+          "value": 74.3,
           "year": 2024
         },
         "hdi": {
@@ -11743,7 +11771,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 18750,
+          "value": 18810,
           "year": 2025
         },
         "density": {
@@ -11791,16 +11819,16 @@
           "year": 2024
         },
         "gdp": {
-          "value": 552324919096,
-          "year": 2024
+          "value": 614398363861,
+          "year": 2025
         },
         "gdp_per_capita": {
-          "value": 50274,
-          "year": 2024
+          "value": 53365,
+          "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 81640,
-          "year": 2024
+          "value": 89440,
+          "year": 2025
         },
         "density": {
           "value": 154.7,
@@ -11808,7 +11836,7 @@
         },
         "literacy": {
           "value": 98.8,
-          "year": 2024
+          "year": 2025
         },
         "hdi": {
           "value": 0.95,
@@ -11828,7 +11856,7 @@
         },
         "internet_users": {
           "value": 100,
-          "year": 2024
+          "year": 2025
         },
         "forest_area": {
           "value": 4.6,
@@ -11843,7 +11871,7 @@
       "region": "Europe & Central Asia",
       "metrics": {
         "population": {
-          "value": 69487000,
+          "value": 69502000,
           "year": 2025
         },
         "area": {
@@ -11851,15 +11879,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 4002587541846,
+          "value": 4008819486937,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 57602,
+          "value": 57679,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 64210,
+          "value": 63940,
           "year": 2025
         },
         "density": {
@@ -11915,7 +11943,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 89490,
+          "value": 89890,
           "year": 2025
         },
         "density": {
@@ -11963,7 +11991,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 85347696278,
+          "value": 85346772166,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -11971,7 +11999,7 @@
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 36330,
+          "value": 36090,
           "year": 2025
         },
         "density": {
@@ -12023,15 +12051,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 147038081129,
+          "value": 169071621508,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 3968,
+          "value": 4563,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 13640,
+          "value": 15640,
           "year": 2025
         },
         "density": {
@@ -12083,15 +12111,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 1353658841,
+          "value": 1343602743,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 4039,
+          "value": 4009,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 4970,
+          "value": 4990,
           "year": 2025
         },
         "density": {
@@ -12203,7 +12231,7 @@
           "year": 2024
         },
         "gdp": {
-          "value": 514697215165,
+          "value": 514697215172,
           "year": 2025
         },
         "gdp_per_capita": {
@@ -12239,8 +12267,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 84.2,
-          "year": 2024
+          "value": 87.1,
+          "year": 2025
         },
         "forest_area": {
           "value": 47.1,
@@ -12319,15 +12347,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 28879806220,
+          "value": 31278084482,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 1318,
+          "value": 1427,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 3990,
+          "value": 4020,
           "year": 2025
         },
         "density": {
@@ -12355,8 +12383,8 @@
           "year": 2025
         },
         "internet_users": {
-          "value": 17.1,
-          "year": 2024
+          "value": 29.7,
+          "year": 2025
         },
         "forest_area": {
           "value": 60.5,
@@ -12379,15 +12407,15 @@
           "year": 2024
         },
         "gdp": {
-          "value": 51215643906,
+          "value": 48763723498,
           "year": 2025
         },
         "gdp_per_capita": {
-          "value": 3021,
+          "value": 2877,
           "year": 2025
         },
         "gni_per_capita_ppp": {
-          "value": 6390,
+          "value": 6420,
           "year": 2025
         },
         "density": {
